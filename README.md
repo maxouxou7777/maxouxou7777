@@ -22,7 +22,8 @@ My website http://maxoupage.free.fr
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=maxouxou7777&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=maxouxou7777&theme=dark&hide_border=true)<br/>
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=maxouxou7777&layout=compact&langs_count=20&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=maxouxou7777&layout=compact&langs_count=20&theme=dark_github)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=maxouxou7777&layout=compact&langs_count=20&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=maxouxou7777&layout=compact&langs_count=20&theme=dark_github)<br/>
+![Lines of Code](./assets/loc-stats.svg)
 
 
 

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="210" viewBox="0 0 495 210" role="img" aria-labelledby="loc-title loc-desc">
+  <title id="loc-title">Lines of Code</title>
+  <desc id="loc-desc">0 total lines of code across 0 repositories. Top languages: none.</desc>
+  <rect x="0.5" y="0.5" width="494" height="209" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect x="20" y="20" width="4" height="18" rx="2" fill="#f0883e"/>
+  <text x="33" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#f0f6fc">Lines of Code</text>
+  <text x="475" y="34" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">@maxouxou7777</text>
+  <line x1="20" y1="50" x2="475" y2="50" stroke="#21262d" stroke-width="1"/>
+  <text x="20" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#58a6ff">0</text>
+  <text x="20" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">total lines of code</text>
+  <text x="20" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">0 repositories · 0 languages</text>
+  <line x1="232" y1="66" x2="232" y2="186" stroke="#21262d" stroke-width="1"/>
+  <text x="256" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">No data available</text>
+</svg>
