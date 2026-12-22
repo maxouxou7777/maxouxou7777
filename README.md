@@ -20,6 +20,9 @@ My website http://maxoupage.free.fr
 # 💻 Tech Stack:
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 # 📊 GitHub Stats:
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=maxouxou7777&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=maxouxou7777&theme=dark&hide_border=true)<br/>
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=maxouxou7777&layout=compact&langs_count=20&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=maxouxou7777&layout=compact&langs_count=20&theme=dark_github)
 
 
